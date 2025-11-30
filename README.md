@@ -7,8 +7,8 @@
 ## 🚀 About Me
 - 🔭 I’m currently working on **Engineering Projects & Learning DSA**
 - 🌱 I’m learning **Python, Java, web dev, Linux and engineering maths**
-- 🎯 Goal: Become an excellent Software Engineer / join the Merchant Navy (Tech route)
-- ⚡ Fun Fact: I break things to learn how they work :)
+- 🎯 Goal: Become an excellent Software Engineer 
+
 
 ---
 
@@ -21,10 +21,10 @@
 ---
 
 ## 📌 Projects
-Here are some projects (add links once you upload them):
+Here are some projects 
 
 - 🔹 **Matrix Solver in Python** – Engineering math helper  
-- 🔹 **Portfolio Website** – Your personal site  
+- 🔹 **Portfolio Website** –  
 - 🔹 **Basic Linux Shell Scripts**  
 - 🔹 **Student Management System (Python/Java)**
 
