@@ -18,18 +18,6 @@
   <img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,nodejs,linux,git,github" />
 </div>
 
----
-
-## 📌 Projects
-Here are some projects 
-
-- 🔹 **Matrix Solver in Python** – Engineering math helper  
-- 🔹 **Portfolio Website** –  
-- 🔹 **Basic Linux Shell Scripts**  
-- 🔹 **Student Management System (Python/Java)**
-
----
-
 ## 📊 GitHub Stats
 <div align="center">
   
